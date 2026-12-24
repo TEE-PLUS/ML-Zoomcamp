@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+variables.data-*
+saved_model.pb
+Module 09-serverless/keras/models/
