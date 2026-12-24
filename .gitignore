@@ -219,3 +219,6 @@ __marimo__/
 variables.data-*
 saved_model.pb
 Module 09-serverless/keras/models/
+
+*.onnx
+*.onnx.data
